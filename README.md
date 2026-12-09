@@ -85,7 +85,14 @@ flutter pub get
 flutter run
 ```
 
-## Author
+## Team
 
-**Daylan S. Cue Kim Dit** · BS Information Technology, Leyte Normal University
-[GitHub](https://github.com/daylancue07) · cuekimdit.daylan@gmail.com
+Built by BS Information Technology students of **Leyte Normal University**:
+
+- **Daylan S. Cue Kim Dit** · [GitHub](https://github.com/daylancue07) · cuekimdit.daylan@gmail.com
+- **Markkent T. Cabradilla**
+- **Trisha Mae Empillo**
+
+---
+
+© 2026 Daylan S. Cue Kim Dit, Markkent T. Cabradilla and Trisha Mae Empillo. All rights reserved.
